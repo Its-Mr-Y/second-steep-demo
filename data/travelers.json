@@ -1,0 +1,498 @@
+[
+  {
+    "archetype": "Ya'an Brick Porter",
+    "hat_style": "douli",
+    "preferred_tea": "road_brick",
+    "greeting": "Laoban, let me set this carrying pole down a breath. A bowl of strong brick tea -- my shoulders hauled half of Ya'an up this pass.",
+    "fair_reply": "Full bowl, honest wen, and your scales sit level. Brother, a porter knows true weight by feel -- may your kettle never run dry.",
+    "greedy_reply": "Aiya, all those gilded words and a price heavy as wet salt! Tell me, Laoban -- am I buying one bowl of tea or the whole mountain?",
+    "free_reply": "Not one wen? That is sending charcoal in the snow, Brother! Keep still -- before I lift my load, your water buckets are mine to haul.",
+    "rumor": "That clerk at the northern pass gate? His boots leak rain. Bring him a dry pair after dusk and he finds a blank seal.",
+    "robe_rgb": [
+      0.22,
+      0.3,
+      0.42
+    ],
+    "voice_pitch": 0.9,
+    "second_steep_reply": "Aha -- bitter on the lip, sweet coming back in the throat! Father took the first bowl for his back, and always slid the second steep to me."
+  },
+  {
+    "archetype": "Disgraced Xiucai Scholar",
+    "hat_style": "scholar",
+    "preferred_tea": "green",
+    "greeting": "A frayed Analects beside a roadside kettle -- what rare company! Pour me green leaf, Laoban; my degree bought far less warmth.",
+    "fair_reply": "Clear broth, straight measure, and unhurried rites. Ten years among the Classics, yet a humble stove teaches the truest text.",
+    "greedy_reply": "Sweet words on the lip, sharp knife on the scale -- you read the chapter on profit well, Laoban. Did the pages on virtue tear loose?",
+    "free_reply": "Entering empty-handed, leaving with fragrance in both sleeves! I lack silver, Brother -- let me brush a spring couplet for your stall.",
+    "rumor": "At the northern pass gate, the guards study tallies while the sun stands high, and study wine jars once dusk falls.",
+    "robe_rgb": [
+      0.34,
+      0.4,
+      0.48
+    ],
+    "voice_pitch": 1.08,
+    "second_steep_reply": "Even spent leaves earn a second hearing in your clay pot, and answer back with gentle sweetness. If only the examiner had your patience."
+  },
+  {
+    "archetype": "Caravan Muleteer",
+    "hat_style": "douli",
+    "preferred_tea": "sheng_puer",
+    "greeting": "Laoban, pry me a flake of sheng pu-erh! That grey lead mule -- once her belly touches cold mud, even spring thunder cannot shift her.",
+    "fair_reply": "Brisk leaf, clean wen, no tall talk. Brother, a man who deals this straight -- next crossing I bring the whole mule string to your shade.",
+    "greedy_reply": "Come now, Brother -- so many fine speeches, and a bill fit for a governor's feast! For that much copper, the mule expects her own bowl.",
+    "free_reply": "You push my copper back? That will not do -- kindness travels both ways! Sit, sit; let me lash that frayed rope on your awning tight.",
+    "rumor": "Two planks on the valley bridge have rotted clean through. Keep your beasts pressed against the upstream rail.",
+    "robe_rgb": [
+      0.38,
+      0.28,
+      0.22
+    ],
+    "voice_pitch": 0.84,
+    "second_steep_reply": "Not bad, not bad -- there is the huigan! Sharp as mountain wind going down, then sweet all the way back up the throat, just like home."
+  },
+  {
+    "archetype": "Wandering Chan Monk",
+    "hat_style": "monk",
+    "preferred_tea": "white",
+    "greeting": "White leaf, if convenient, Brother. This old monk's hem carries enough ridge dust to cloud a whole pot of temple straw.",
+    "fair_reply": "Clear leaf, quiet water, an unclouded scale. You offer tea, I offer wen -- neither of us carries a heavy stone away in his sleeve.",
+    "greedy_reply": "This poor monk walked the hills to lay down worldly burdens. With prices like these, Laoban, you certainly speed my detachment.",
+    "free_reply": "No need to bow again, Brother -- your Analects stays shut on the bench, yet this warm bowl already preached the clearest sutra.",
+    "rumor": "At noon the northern pass clerks put down their brushes. Listen by the gatehouse -- the brazier hears them snore.",
+    "robe_rgb": [
+      0.48,
+      0.44,
+      0.35
+    ],
+    "voice_pitch": 0.98,
+    "second_steep_reply": "Same silver buds, same boiling water -- yet where did this quiet sweetness hide a moment ago? My old abbot took thirty years to show me."
+  },
+  {
+    "archetype": "Sichuan Salt Merchant",
+    "hat_style": "guapimao",
+    "preferred_tea": "da_hong_pao",
+    "greeting": "Laoban, have you eaten yet? Steep me Da Hong Pao -- after three days weighing brine, these lips ache for real Wuyi cliff tea.",
+    "fair_reply": "Full weight, modest profit, and cleaner scales than the Chengdu salt office! That is how a bamboo stall grows into an old house.",
+    "greedy_reply": "Wah, what honey on the tongue and what a sharp knife beneath the tray! Even the Chengdu salt office leaves a trader his cotton shirt.",
+    "free_reply": "How can a guest take Da Hong Pao for nothing? Very well, this cup is yours, Brother -- come to Chengdu, and the whole table is mine.",
+    "rumor": "Slip a paper packet of rock tea under the northern gate at dusk, and the tax clerk shuts his ledger early.",
+    "robe_rgb": [
+      0.38,
+      0.2,
+      0.24
+    ],
+    "voice_pitch": 1.02,
+    "second_steep_reply": "Now the charcoal yields to wild orchid -- real gongfu in that pour, Shifu! Good rock tea, like a wise trader, keeps its finest heart in reserve."
+  },
+  {
+    "archetype": "Tea-Tax Clerk in Disguise",
+    "hat_style": "guapimao",
+    "preferred_tea": "oolong",
+    "greeting": "A neat little stove, pitched well clear of the county tally house. Roasted oolong, Laoban -- let us see how your accounts taste.",
+    "fair_reply": "Exact measure, orderly pour, and not a single wen out of place. A pity such tidy trade appears nowhere in the county register.",
+    "greedy_reply": "A most spirited margin for unlisted leaf. Careful, Laoban -- some travelers on this pass carry vermilion seals inside their sleeves.",
+    "free_reply": "No coin? Let us enter this as roadside hospitality, not a gift. In certain yamen offices, the line between those two words is steep.",
+    "rumor": "Once the night drum beats at the northern pass gate, unlisted carts roll through in the dark. An oversight, naturally.",
+    "robe_rgb": [
+      0.16,
+      0.2,
+      0.32
+    ],
+    "voice_pitch": 1.05,
+    "second_steep_reply": "A gentleman's bond is clear as spring water -- so take a quiet word in return. The old mulberry bridge downstream keeps no toll watcher."
+  },
+  {
+    "archetype": "Homesick Garrison Soldier",
+    "hat_style": "douli",
+    "preferred_tea": "red",
+    "greeting": "Brother, that pine-smoked red tea -- the steam caught me ten paces back! Pour a hot bowl; camp broth tastes of boiled saddle-felt.",
+    "fair_reply": "Only that many wen? Good, good -- a garrison soldier's pay is thin as rice gruel, yet there is still room in it for honest tea.",
+    "greedy_reply": "All that talk of loyal pillars of the realm, and then you raid my belt purse! If the empire prizes me so dearly, let the empire pay.",
+    "free_reply": "Put my copper back, you say? Aiya, Brother -- that scolding tone sounds just like my auntie back in Sichuan. My cold hands thank you.",
+    "rumor": "At the northern pass gate, our old squad leader cannot read a single character. Stamp any slip red and walk right past.",
+    "robe_rgb": [
+      0.42,
+      0.22,
+      0.18
+    ],
+    "voice_pitch": 0.88,
+    "second_steep_reply": "Auntie always poured twice before I laced my straw sandals. First bowl warmed my belly; second steep was her trick to keep me home longer."
+  },
+  {
+    "archetype": "Herb & Root Gatherer",
+    "hat_style": "douli",
+    "preferred_tea": "aged_white",
+    "greeting": "Laoban, six days digging roots in wet mist, and the damp has moved into my knees. Any seven-year aged white tea to drive it out?",
+    "fair_reply": "Mellow old leaf, honest wen, and a level hand. You understand the worth of things that spend seven winters growing quiet.",
+    "greedy_reply": "You flatter these mud-caked shins like a duke's silk boots, then ask a ransom! Tell me, Brother -- did you dig this leaf from solid jade?",
+    "free_reply": "Not a single wen? Then do not refuse this dried wild ginger, Laoban -- no ceremony! The hills gave it to me free, so I pass warmth on.",
+    "rumor": "Gate clerks at the northern pass turn saddlebags inside out twice, yet never poke their fingers into bitter root baskets.",
+    "robe_rgb": [
+      0.26,
+      0.38,
+      0.28
+    ],
+    "voice_pitch": 0.96,
+    "second_steep_reply": "Ha -- bitter herb first, then sweet huigan lingering at the root of the tongue! Behind the mossy shrine grows a wild tea tree; I will mark it."
+  },
+  {
+    "archetype": "Imperial Post Courier",
+    "hat_style": "guapimao",
+    "preferred_tea": "road_brick",
+    "greeting": "Road brick, Laoban, boiling hot and strong! The county dispatch has wings on the wax, yet my poor post-horse still has only four legs.",
+    "fair_reply": "Quick pour, true wen, no wasted speech. If every relay station along this pass kept accounts like yours, I would dine at home tonight.",
+    "greedy_reply": "Keep your sage-talk, Brother! For that heavy stack of copper, this bowl of brick tea had better sprout four hooves and carry the letter!",
+    "free_reply": "You wave my purse away? Either you bribe the post or your heart sits straighter than the road. Give me your family name, Laoban.",
+    "rumor": "Reach the northern pass gate while the clerk is still blowing on his morning congee. He scarce glances at a seal.",
+    "robe_rgb": [
+      0.32,
+      0.26,
+      0.2
+    ],
+    "voice_pitch": 1.12,
+    "second_steep_reply": "Pour slow, Brother... Mother always told me the first cup belonged to the imperial post, and the second steep belonged to her own son."
+  },
+  {
+    "archetype": "Blind Erhu Busker",
+    "hat_style": "guapimao",
+    "preferred_tea": "jasmine",
+    "greeting": "I read your stall by the kettle's high song and jasmine riding the breeze. One fragrant bowl, Shifu, and my bow arm can rest a beat.",
+    "fair_reply": "Honest wen, clear pour, no sour note in the greeting. Like two silk strings tuned in fifths -- even a blind man hears a gentleman.",
+    "greedy_reply": "What a sweet prelude on the tongue, followed by such a crooked final note! Bandits empty my sleeve too, Laoban, without the opera.",
+    "free_reply": "Not one copper asked? Then sit, sit -- let my erhu keep your kettle company. Between friends on a cold road, nobody counts the verses.",
+    "rumor": "I busk outside the northern pass gate. At noon the clerk snores in three-beat time; whole packs slip past between breaths.",
+    "robe_rgb": [
+      0.3,
+      0.32,
+      0.38
+    ],
+    "voice_pitch": 1.04,
+    "second_steep_reply": "Listen -- the jasmine sweetness returns after the swallow, just like the echo under the old pass gate. There is a hollow road beneath it."
+  },
+  {
+    "archetype": "River Ferryman",
+    "hat_style": "douli",
+    "preferred_tea": "liu_bao",
+    "greeting": "Laoban, any dark Liu Bao in that basket? River fog climbed aboard my skiff at first light and still refuses to pay its crossing fare!",
+    "fair_reply": "A fair crossing, a fair bowl, and worth every wen! That dark betel-warmth drives chill from the ribs better than a jar of huangjiu.",
+    "greedy_reply": "Gilded sayings and a ferry-robber's tally! For that many wen, Brother, I could pole my skiff clear to Wuzhou and fetch the leaves myself.",
+    "free_reply": "Not a single wen? On a pass where clerks would tax the fog if it sat still! Next river crossing, Laoban, your pole and baskets ride free.",
+    "rumor": "The valley bridge toll doubled at sunrise, yet by dusk the watchman slips down to the wine-shop by the landing.",
+    "robe_rgb": [
+      0.2,
+      0.34,
+      0.38
+    ],
+    "voice_pitch": 0.86,
+    "second_steep_reply": "First bowl warmed my knuckles; this second steep goes straight to the marrow! Look for my single lantern by the reeds at dusk -- no toll there."
+  },
+  {
+    "archetype": "Widowed Silk Weaver",
+    "hat_style": "douli",
+    "female": true,
+    "preferred_tea": "jasmine",
+    "greeting": "Laoban, pour me jasmine if the pot is warm. Three days leaning over the shuttle, and silk dust sits heavy at the back of my throat.",
+    "fair_reply": "Every copper straight, every gesture measured like even warp-threads. Many quote the Classics, Brother; few weave them into their hands.",
+    "greedy_reply": "Save the embroidered speech for grand ladies, Laoban. A weaver knows a crooked seam beneath bright silk the instant her thumb touches it.",
+    "free_reply": "No wen at all? Since my husband passed, every favor on this road has carried hidden interest. Take this red silk thread for good fortune.",
+    "rumor": "After dusk the northern pass clerks drink in the inn back room; keep an ear to the lattice and learn their patrol hours.",
+    "robe_rgb": [
+      0.42,
+      0.28,
+      0.38
+    ],
+    "voice_pitch": 1.16,
+    "second_steep_reply": "My husband always saved me the second steep after we put out the loom lamp. He said jasmine spoke softly once the rush ended. He was right."
+  },
+  {
+    "archetype": "Wuyi Tea Factor",
+    "hat_style": "guapimao",
+    "preferred_tea": "oolong",
+    "greeting": "No guild banner, no excise tally, only charcoal and clay -- bold trade, Laoban! Dare I ask if you carry real charcoal-baked Wuyi oolong?",
+    "fair_reply": "Clean roast, bright rock bone, and an honest copper count. Three parts leaf, seven parts water -- you handle Wuyi leaf with true respect.",
+    "greedy_reply": "Fine classical maxims cannot sweeten a robber's beam-scale, Laoban. I buy mountain leaf from Fuzhou to Ya'an, and I know its true wen.",
+    "free_reply": "Not one coin? Either you store up merit in Heaven, or you plan to sell me a lame mule at dawn! Still -- next market, my table is yours.",
+    "rumor": "At the northern pass gate, clerks sniff every bamboo hamper for Wuyi leaf, yet wave salt crates straight through.",
+    "robe_rgb": [
+      0.28,
+      0.24,
+      0.34
+    ],
+    "voice_pitch": 0.94,
+    "second_steep_reply": "Now the rock-sweetness wakes! Father always sold the first infusion to the brokers and saved this second steep at nightfall for his own sons."
+  },
+  {
+    "archetype": "Retired Bannerman",
+    "hat_style": "official",
+    "preferred_tea": "ancient_tree",
+    "greeting": "Old Sir's knees know every stone of this climb, and my camp kettle is rusted shut. Steep me ancient-tree leaf, Laoban -- no thin chaff.",
+    "fair_reply": "True measure, civil bow, and leaf with backbone. You run a cleaner stall by the roadside than half the garrison commissaries I inspected.",
+    "greedy_reply": "Spare an old soldier the honeyed bows! A smiling tongue never turned three-wen twigs into ten-wen tribute leaf, not in my forty years.",
+    "free_reply": "No copper? Strange mercy along a tax-road, Brother. Take an old bannerman's word -- a man remembers who warmed his hands when snow fell.",
+    "rumor": "Those Green Standard lads at the northern pass gate grow mighty nearsighted once a jar of rice wine arrives after third watch.",
+    "robe_rgb": [
+      0.24,
+      0.26,
+      0.36
+    ],
+    "voice_pitch": 0.82,
+    "second_steep_reply": "A second steep for an old ghost? My watchmate shared his last pinch of Yunnan leaf with me the winter night the pass held. Drink with me."
+  },
+  {
+    "archetype": "Runaway Apothecary",
+    "hat_style": "scholar",
+    "preferred_tea": "aged_white",
+    "greeting": "Shifu, my pulse is racing faster than the gorge stream. Have you seven-year aged white tea to cool the heat before I take the high trail?",
+    "fair_reply": "Clean aged leaf, calm water, and not one wen over the mark. As a physician, I call this the finest prescription on the Sichuan road.",
+    "greedy_reply": "Confucian bows while you bleed my purse dry? Even back in my own apothecary shop, Laoban, I charged less for shaved Manchurian antler!",
+    "free_reply": "You ask nothing? Free bowls on a mountain road usually hide bitter dregs, yet yours smells only of honest pine. My deep thanks, Brother.",
+    "rumor": "The northern pass captain buys my sleep draughts on the sly; walk through at noon while he nods off beside his desk.",
+    "robe_rgb": [
+      0.32,
+      0.38,
+      0.34
+    ],
+    "voice_pitch": 1.1,
+    "second_steep_reply": "There -- that warm huigan soothing the chest! My old apothecary master saved the second steep for us apprentices after pounding herbs till midnight."
+  },
+  {
+    "archetype": "Mountain Fortune Teller",
+    "hat_style": "scholar",
+    "preferred_tea": "white",
+    "greeting": "My bamboo lots rattled twice at the bend -- good omen! Pale silver-needle white tea, Laoban, and let us read the mist in the cup.",
+    "fair_reply": "Level scales, unhurried rites, clear liquor. High mountain, flowing water -- my divining slips seldom meet a stall with such fair luck.",
+    "greedy_reply": "All that sage-talk to skin a wandering seer's sleeve! Laugh if you like, Laoban, yet my slips just foretold a cracked clay kettle.",
+    "free_reply": "Not a single wen? Even hillside shrines expect two sticks of incense! Mark this omen well, Brother -- kindness outlives hammered brass.",
+    "rumor": "Behind the wayside shrine's cracked stone lion winds a narrow goat track clear around the northern pass gate.",
+    "robe_rgb": [
+      0.28,
+      0.26,
+      0.42
+    ],
+    "voice_pitch": 1.0,
+    "second_steep_reply": "See how the silver needles unfold a second time, sweeter than the first? Take a secret in return: follow the goat path behind the cracked lion."
+  },
+  {
+    "archetype": "Porcelain Peddler",
+    "hat_style": "guapimao",
+    "preferred_tea": "green",
+    "greeting": "Laoban, sit, sit -- let me catch my breath! Pour Sichuan green tea; all my own Jingdezhen cups are bound tight in rice straw today.",
+    "fair_reply": "Crisp green broth, honest wen, and civil manners -- rarer on this pass than an unchipped cobalt saucer after a mule stumbles!",
+    "greedy_reply": "Aiya, Laoban! Flatter me like a palace buyer all afternoon -- my hand-painted bowls from Jiangxi cost fewer wen than that little cup!",
+    "free_reply": "No coin? On this mountain, sudden kindness makes a peddler check his straw crates twice -- yet my palms are warm. Next time, tea is on me.",
+    "rumor": "At the northern pass gate, clerks poke iron rods into straw crates for tea -- unless a pretty saucer slips into their sleeve.",
+    "robe_rgb": [
+      0.24,
+      0.36,
+      0.48
+    ],
+    "voice_pitch": 1.06,
+    "second_steep_reply": "Aha, sweeter on the second steep! Father always painted a tiny carp at the bottom of his tea bowls so a friend would greet you twice."
+  },
+  {
+    "archetype": "Old Army Cook",
+    "hat_style": "guapimao",
+    "preferred_tea": "red",
+    "greeting": "Have you eaten yet, Little Brother? Steep me smoked red tea quick -- thirty winters by iron cauldrons left frost living inside my knees.",
+    "fair_reply": "Honest measure, boiling water, straight copper. You run a truer kitchen out of two baskets than any garrison quartermaster I served under.",
+    "greedy_reply": "Keep the bowed head and classic proverbs, Laoban! Our crooked army sutler short-weighted a whole regiment with half that ceremony.",
+    "free_reply": "Not one wen from an old pot-scrubber? Thirty years ladling millet for hungry boys, and today a stranger warms the cook's own bowl free.",
+    "rumor": "The northern pass watch hates leaving a hot stewpot at dusk; slip past while the ladle clangs against the iron rim.",
+    "robe_rgb": [
+      0.44,
+      0.32,
+      0.24
+    ],
+    "voice_pitch": 0.85,
+    "second_steep_reply": "You poured the second steep without me asking? My boys on winter watch used to save me the sweet second bowl beside the embers. Good lad."
+  },
+  {
+    "archetype": "Broke Capital Poet",
+    "hat_style": "scholar",
+    "preferred_tea": "sheng_puer",
+    "greeting": "This mountain mist -- thick enough to grind ink in! Pry me raw pu-erh, Laoban; fame in the capital buys applause, not winter charcoal.",
+    "fair_reply": "Sharp Yunnan leaf, gentle wen, and a scholar's courtesy. Even Master Kong might overlook your missing tax-seal for a pour this clean.",
+    "greedy_reply": "Flattery dressed in the Rites still empties a thin sleeve, Brother. Save that glossy rhetoric for the chief examiners in Beijing!",
+    "free_reply": "Not a single wen? In the capital even morning frost asks silver! Either you are a hidden sage, Laoban, or a terrible businessman.",
+    "rumor": "That clerk at the northern pass gate failed the provincial exams thrice; praise his doorway couplets and he waves you on.",
+    "robe_rgb": [
+      0.38,
+      0.4,
+      0.42
+    ],
+    "voice_pitch": 1.14,
+    "second_steep_reply": "There -- bitterness turns to huigan! Father always claimed the truest line of a poem hides inside the leaves until the second steep wakes it."
+  },
+  {
+    "archetype": "Dusk Lantern Maker",
+    "hat_style": "guapimao",
+    "preferred_tea": "liu_bao",
+    "greeting": "Twilight creeps down the pines fast, Brother. Got dark aged Liu Bao by your coals? My oiled-paper frames are dry, yet my bones are chilled.",
+    "fair_reply": "Rites kept, copper counted clean, and rich dark liquor. Laoban, your little charcoal stove lights this dusk far warmer than my lanterns.",
+    "greedy_reply": "Sweet classics cannot gild a sour tally, Laoban. I string red paper lanterns for mountain roads, not silk blindfolds for my own eyes.",
+    "free_reply": "Not a single wen? On this mountain ridge, free kindness startles a man worse than roadside bandits! Sit, sit -- let me trim your wick.",
+    "rumor": "Avoid the valley bridge after nightfall; tollmen dim their lamps on purpose and count mule packs by rough feel.",
+    "robe_rgb": [
+      0.46,
+      0.28,
+      0.2
+    ],
+    "voice_pitch": 0.97,
+    "second_steep_reply": "A second steep for a lantern-peddler? Remember my mark, Brother: look for twin red paper lamps hung low below the bridge. They show a ford."
+  },
+  {
+    "archetype": "Sichuan Salt Smuggler",
+    "hat_style": "douli",
+    "preferred_tea": "liu_bao",
+    "greeting": "A bowl of dark Liu Bao, Brother -- hot enough to scald the chill off. Three nights out of Ziliujing and my tongue still tastes of brine.",
+    "fair_reply": "Straight weight for straight wen, and no prying questions. Ha -- you would starve in three days as a Sichuan salt commissioner, Laoban.",
+    "greedy_reply": "Heaven spare a weary man! First the salt monopoly, now a mountain tea-pot? Keep your bows, Laoban -- my back already carries enough tax.",
+    "free_reply": "Not one copper asked? A kindness on a dark trail is never forgotten. Here, take a clean pinch of well-salt -- your millet will thank me.",
+    "rumor": "The salt patrol down at Luding Bridge can tell a heavy-laden mule from an empty one by the pitch of its bells.",
+    "robe_rgb": [
+      0.28,
+      0.25,
+      0.22
+    ],
+    "voice_pitch": 0.86,
+    "second_steep_reply": "Mellow, sweet, no bite left in it... Mother always saved me the second steep by the hearth, however late I crept home from the salt wells."
+  },
+  {
+    "archetype": "Traveling Opera Singer",
+    "hat_style": "guapimao",
+    "preferred_tea": "jasmine",
+    "greeting": "Jasmine, Shifu, gently steeped! Last night in the courtyard I played a weeping widow for three acts, and sang my poor throat dry as straw.",
+    "fair_reply": "Fair copper, bright fragrance, and not a rough edge in the cup. May your bamboo kettle sing as sweetly as the flutes of Chengdu!",
+    "greedy_reply": "Good heavens, Laoban -- at that imperial ransom, tonight I need no greasepaint or rags; I shall play the beggar both onstage and off!",
+    "free_reply": "You refuse my wen? Then pour yourself a cup and lend an ear, Brother -- this humble singer owes you a verse from the Peony Pavilion.",
+    "rumor": "Inside the Ya'an guildhall, tea brokers whisper their true silver prices whenever our copper gongs crash loudest.",
+    "robe_rgb": [
+      0.64,
+      0.2,
+      0.24
+    ],
+    "voice_pitch": 1.24,
+    "second_steep_reply": "Hear how the jasmine lingers soft and sweet on the second pour? My old stage master taught me always to keep the finest note for the close."
+  },
+  {
+    "archetype": "Retired Imperial Censor",
+    "hat_style": "scholar",
+    "preferred_tea": "da_hong_pao",
+    "greeting": "No need to rise, Laoban -- my court hat has gathered dust these seven years. Have you Da Hong Pao worthy of an old censor's quiet hour?",
+    "fair_reply": "A clear account, settled without flattery or deceit. Would that the salt commissioners of Sichuan kept ledgers half as spotless as yours.",
+    "greedy_reply": "Such polished phrases to disguise a crooked measure. In Beijing I impeached a prefect for taking less -- fortunate for you my brush rests.",
+    "free_reply": "While I wore the crane badge, I dared not accept even a single sour plum. Retirement has its quiet mercies -- I thank you with both hands.",
+    "rumor": "Up at Dajianlu, the very same string of pack-mules somehow earns two separate entries in the magistrate's tax ledger.",
+    "robe_rgb": [
+      0.22,
+      0.26,
+      0.36
+    ],
+    "voice_pitch": 0.82,
+    "second_steep_reply": "When I held office, many hurried to fill my first cup; how few stayed to pour a second. My late wife always served two before I signed a decree."
+  },
+  {
+    "archetype": "Yunnan Muleteer Boss",
+    "hat_style": "douli",
+    "preferred_tea": "sheng_puer",
+    "greeting": "Thirty mules out of Yunnan, Laoban, and every bell ringing up the ridge! Pry a fat flake off that sheng pu-erh cake -- let's wake the road.",
+    "fair_reply": "Stout Yunnan liquor, fair wen, and an honest hand at the kettle. My drivers shall hear of your shade-mat before we reach the next halt!",
+    "greedy_reply": "Ho, Brother -- that price climbs steeper than Erlang Mountain! For that many copper strings, the tea cake ought to haul its own panniers.",
+    "free_reply": "Not one wen? Good, good -- you know how a slender stream runs far! Let my lead mule's bell bring a string of thirsty buyers to your fire.",
+    "rumor": "The ferryman down at Fulin takes pressed tea bricks for passage now; his wife sells them upriver by the jin.",
+    "robe_rgb": [
+      0.42,
+      0.3,
+      0.18
+    ],
+    "voice_pitch": 0.8,
+    "second_steep_reply": "Ho -- now the huigan blooms sweet as mountain pears! Take a caravan secret, Brother: behind the Fulin shrine runs a spring that turns rough leaf gold."
+  },
+  {
+    "archetype": "Mountain Herbalist Widow",
+    "hat_style": "douli",
+    "female": true,
+    "preferred_tea": "white",
+    "greeting": "Little Brother, sit a breath yourself -- who pours tea for you? My late husband swore by pale white leaf after a cold day digging roots.",
+    "fair_reply": "A fair handful of wen, and tender water not boiled to ruin the buds. May the mountain give back to you as freely as it gives to me.",
+    "greedy_reply": "Aiya, such tall copper for so small a bowl! At this rate, Brother Gu, an old widow will have to dig wild ginseng out from beneath the snow.",
+    "free_reply": "No coin from me? You must not spoil an old neighbor -- take this dried angelica root for your soup. My old man never left a kindness unpaid.",
+    "rumor": "Musk traders coming down from Dajianlu warn that the iron-chain bridge above Luding has lost three rotten planks.",
+    "robe_rgb": [
+      0.3,
+      0.44,
+      0.34
+    ],
+    "voice_pitch": 1.16,
+    "second_steep_reply": "There is that quiet sweetness returning... My husband always saved the second steep for me while he hung his hoe. Bless you for keeping his way."
+  },
+  {
+    "archetype": "Jingdezhen Kiln Factor",
+    "hat_style": "guapimao",
+    "preferred_tea": "green",
+    "greeting": "Shifu, may I turn this cup over a moment? Honest foot-ring, clean glaze. Pour Sichuan green tea -- a white bowl never lies about the leaf.",
+    "fair_reply": "Clear jade liquor, fair wen, and steady craft. Sound as a Jingdezhen bowl that rings true under the thumbnail -- here is your copper.",
+    "greedy_reply": "For that many wen, Brother, surely I pack the clay cup home in my basket too! Turn it over -- does it hide an imperial reign mark?",
+    "free_reply": "Not one coin? Between craftsmen, accounts sit lightly -- hand me that chipped rim over there. I carry silver staples in my belt pouch.",
+    "rumor": "Down in Ya'an, a quiet muleteer packs fine blue-and-white teacups inside hollow baskets of coarse brick tea.",
+    "robe_rgb": [
+      0.2,
+      0.36,
+      0.48
+    ],
+    "voice_pitch": 1.02,
+    "second_steep_reply": "Look at the pale jade of the second steep -- my father taught me to judge porcelain glaze by this exact pour. Come closer, Brother, I'll show you."
+  },
+  {
+    "archetype": "Qing Bannerman Courier",
+    "hat_style": "official",
+    "preferred_tea": "red",
+    "greeting": "Red-feather dispatches bound for Dajianlu, Laoban! Steep smoked red tea boiling hot before the relay groom cinches my fresh mount.",
+    "fair_reply": "Stout pine-smoke brew and honest copper to the last wen. Would that the postmasters along this pass kept ledgers half as straight as yours.",
+    "greedy_reply": "That tally for a roadside bowl? Keep your bows, peddler -- I would sooner drink cold rain off my hat brim than feed a profiteer.",
+    "free_reply": "No coin asked? Take a bannerman's plain word, Brother -- your charcoal stove and your name shall go unmentioned at the county relay house.",
+    "rumor": "Three fresh relay mounts stood stamping in the Luding Bridge stable last night, yet the groom swore blind he had none.",
+    "robe_rgb": [
+      0.52,
+      0.2,
+      0.16
+    ],
+    "voice_pitch": 0.88,
+    "second_steep_reply": "A second steep before I mount? Mother always told me the first bowl was for the long road, and the second bowl was for coming safely home."
+  },
+  {
+    "archetype": "Wudang Daoist Geomancer",
+    "hat_style": "monk",
+    "preferred_tea": "aged_white",
+    "greeting": "My bronze compass led me down from Wudang, Fellow Wayfarer, yet it was the camphor scent of aged white leaf that halted my straw sandals.",
+    "fair_reply": "Clean measure, gentle wen, and your charcoal stove faces morning east besides! Do not move it an inch -- the mountain qi likes this spot.",
+    "greedy_reply": "Laughable as a crooked compass, Laoban! At that celestial price, you must have plucked each bud straight from the Jade Emperor's garden!",
+    "free_reply": "You push away my copper? Then let me read the ridge for you free -- I shall mark a sheltered ledge where winter wind goes away hungry.",
+    "rumor": "High above Ya'an, the green dragon vein bends west. Dig beneath the twin cedars and you will strike sweet water.",
+    "robe_rgb": [
+      0.24,
+      0.34,
+      0.38
+    ],
+    "voice_pitch": 0.94,
+    "second_steep_reply": "Aha -- the aged leaf opens its deep sweetness! My Wudang master said the sleeping dragon only wakes when the same herbs drink spring water twice."
+  },
+  {
+    "archetype": "Tea-Cake Baker Daughter",
+    "hat_style": "guapimao",
+    "female": true,
+    "preferred_tea": "ancient_tree",
+    "greeting": "Laoban, Father presses the tea cakes and I tend the coals since dawn! Steep me ancient-tree leaf, clear and bright -- no hearth smoke today.",
+    "fair_reply": "True copper and a clean pour! Father would trust you to weigh every jin of his winter cakes without squinting twice at the beam.",
+    "greedy_reply": "Aiya, Brother -- what a sharp price for a young kettle! For that many wen I could hire two sturdy porters clear across to Dajianlu!",
+    "free_reply": "No coin? Don't you argue -- keep your clay bowl warm tomorrow morning, Laoban! I am bringing you the very first cake off Father's hearth.",
+    "rumor": "A wealthy broker down in Ya'an pays double silver for any aged cake bearing the plum-blossom stamp of an old baker.",
+    "robe_rgb": [
+      0.56,
+      0.4,
+      0.24
+    ],
+    "voice_pitch": 1.2,
+    "second_steep_reply": "Sweet huigan rising right behind the tongue -- you saved the best steep for me, just as Grandfather always did. That old plum stamp was his."
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "departure_qionglai",
+    "title": "Flyleaf: The Leaky Awning",
+    "unlock_tea_id": "",
+    "analects_ref": "Analects I.1",
+    "quote": "The Master said: Is it not pleasant to learn with a constant perseverance and application? Is it not delightful to have friends coming from distant quarters?",
+    "xiao_he_note": "Die, when my chest gets strong in spring, let us fold up the leaky two-copper writing awning and stop copying other people's journeys. I wrote every mountain tea from your caravan letters in these margins, and pressed one flat paper crane here to hold our place. Let us walk north and taste them all."
+  },
+  {
+    "id": "tea_road_brick",
+    "title": "Margin Note: Compressed Road Brick",
+    "unlock_tea_id": "road_brick",
+    "analects_ref": "Analects IV.16",
+    "quote": "The Master said: The mind of the superior man is conversant with righteousness; the mind of the mean man is conversant with gain.",
+    "xiao_he_note": "Old Gao let me smell a roasted Ya'an tea brick through his rain cape today! Die says merchants sit lowest, yet Gao sang the whole way up the mud hill. I think Master Kong would have poured him a hot bowl."
+  },
+  {
+    "id": "tea_green",
+    "title": "Margin Note: Sichuan Green Leaf",
+    "unlock_tea_id": "green",
+    "analects_ref": "Analects VI.23",
+    "quote": "The Master said: The wise find pleasure in water; the virtuous find pleasure in hills. The wise are active; the virtuous are tranquil.",
+    "xiao_he_note": "A Mengding tea-picker paid Die two copper to write his wife that spring buds looked like jade bamboo shoots in mountain dew. My chipped clay cup only holds coarse twigs tonight, yet I pretended the steam came straight off Mengding peak."
+  },
+  {
+    "id": "tea_jasmine",
+    "title": "Margin Note: Scented Jasmine",
+    "unlock_tea_id": "jasmine",
+    "analects_ref": "Analects IX.17",
+    "quote": "The Master, standing by a stream, said: It passes on just like this, not ceasing day or night.",
+    "xiao_he_note": "Die copied a letter for a Red-Cliff boatman whose crates smelled of white jasmine all the way from Fuzhou. When my lungs are warm in spring, I want to sit on the ferry planks with Die and fold ten paper cranes to float down to Chengdu."
+  },
+  {
+    "id": "tea_sheng_puer",
+    "title": "Margin Note: Yunnan Sheng Pu'er",
+    "unlock_tea_id": "sheng_puer",
+    "analects_ref": "Analects IX.28",
+    "quote": "The Master said: When the year becomes cold, then we know how the pine and the cypress are the last to lose their leaves.",
+    "xiao_he_note": "A Yunnan muleteer's tally spoke of fierce wild tea cakes hauled thirty days through fog and ridge frost. He told Die the first sip bites sharp as winter wind, then turns sweet all the way back up the throat. I want to grow strong like that leaf."
+  },
+  {
+    "id": "tea_white",
+    "title": "Margin Note: Silver Needle White",
+    "unlock_tea_id": "white",
+    "analects_ref": "Analects II.4",
+    "quote": "The Master said: At fifteen, I had my mind bent on learning. At thirty, I stood firm. At forty, I had no doubts.",
+    "xiao_he_note": "Die read aloud a Fuding factor's letter about silver buds dried softly in mountain sun without ever touching a hot iron wok. Even the spring water must stay gentle. I brushed 'White Tea' lightly in this margin so my ink would not scald it."
+  },
+  {
+    "id": "tea_red",
+    "title": "Margin Note: Smoked Wuyi Red Tea",
+    "unlock_tea_id": "red",
+    "analects_ref": "Analects IV.25",
+    "quote": "The Master said: Virtue is not left to stand alone. He who practices it will have neighbors.",
+    "xiao_he_note": "A homesick garrison soldier paid Die to tell his auntie that smoked Wuyi red leaf smells of pine logs and dark winter plums. Whenever valley fog creeps beneath our door, I wish our little clay brazier smelled like a pine hearth in Fujian."
+  },
+  {
+    "id": "tea_oolong",
+    "title": "Margin Note: Roasted Wuyi Oolong",
+    "unlock_tea_id": "oolong",
+    "analects_ref": "Analects II.11",
+    "quote": "The Master said: If a man keeps cherishing his old knowledge, so as continually to be acquiring new, he may be a teacher of others.",
+    "xiao_he_note": "A Wuyi merchant told Die that charcoal-baked rock tea wakes slowly, saving its true orchid fragrance for the second steep. Die tapped this passage and smiled: Master Kong said the same thing -- warming the old until it turns sweet."
+  },
+  {
+    "id": "tea_liu_bao",
+    "title": "Margin Note: Basket-Aged Liu Bao",
+    "unlock_tea_id": "liu_bao",
+    "analects_ref": "Analects VIII.7",
+    "quote": "The philosopher Tsang said: The officer may not be without breadth of mind and vigorous endurance. His burden is heavy and his course is long.",
+    "xiao_he_note": "Old Gao swears dark Liu Bao pressed in bamboo baskets keeps damp mountain chill out of a porter's bones better than quilted wool. When Die and I walk the wet passes together, we will keep a dry basket beside our stove for anyone shivering."
+  },
+  {
+    "id": "tea_aged_white",
+    "title": "Margin Note: Seven-Year Aged White",
+    "unlock_tea_id": "aged_white",
+    "analects_ref": "Analects XIV.10",
+    "quote": "The Master said: To be poor without murmuring is difficult. To be rich without being proud is easy.",
+    "xiao_he_note": "Die copied an apothecary's receipt for seven-year white leaf sealed in tribute jars as medicine for chest fevers. Seven winters is almost half my whole life! Imagine tender leaves waiting quietly in clay jars just to calm someone's cough."
+  },
+  {
+    "id": "tea_da_hong_pao",
+    "title": "Margin Note: Da Hong Pao Oolong",
+    "unlock_tea_id": "da_hong_pao",
+    "analects_ref": "Analects VII.16",
+    "quote": "The Master said: With coarse rice to eat, with water to drink, and my bended arm for a pillow -- I have still joy in the midst of these things.",
+    "xiao_he_note": "Copied from a guild receipt: 'One chest of Big Red Robe, cliff-roasted, worth twelve taels.' Twelve taels! Die laughed and said our chipped clay cup holds hot water just as faithfully. Still -- one day I want to taste a single leaf."
+  },
+  {
+    "id": "tea_ancient_tree",
+    "title": "Margin Note: Ancient Tree Gushu",
+    "unlock_tea_id": "ancient_tree",
+    "analects_ref": "Analects VII.1",
+    "quote": "The Master said: A transmitter and not a maker, believing in and loving the ancients, I venture to compare myself with our old Peng.",
+    "xiao_he_note": "A caravan captain swore there are wild tea trees south of Ya'an taller than our village banyan, standing three hundred winters in mountain cloud. Die, if we ever steep a pot of ancient-tree leaf, pour the second cup slowly beside mine."
+  },
+  {
+    "id": "note_iron_back_gao",
+    "title": "Margin Note: Old Gao's Road Song",
+    "unlock_tea_id": "",
+    "analects_ref": "Analects XII.5",
+    "quote": "Sze-ma Niu, full of anxiety, said: All men have brothers, I only have not. Tsze-hsia said: All within the four seas will be his brothers.",
+    "xiao_he_note": "Old Iron-Back Gao stooped under our leaky awning soaked to the knees and paid Die two copper to write his married sister. Before he left, he tucked roasted Ya'an leaf in Die's sleeve for me and sang down the mud lane. I wish I had broad shoulders like Uncle Gao."
+  },
+  {
+    "id": "note_xu_wenyuan",
+    "title": "Margin Note: Four Failed Exams",
+    "unlock_tea_id": "",
+    "analects_ref": "Analects XV.2",
+    "quote": "The Master said: The superior man may indeed have to endure want, but the mean man, when he is in want, gives way to unbridled license.",
+    "xiao_he_note": "Tonight the oil lamp guttered while Die taught me three new characters. I asked if he was sad he failed the county exam four times long ago. He only tapped his inkstone and laughed: 'The sky still held up, Little Crane -- and I got to stay home and read to you.'"
+  },
+  {
+    "id": "note_lin_cheng",
+    "title": "Margin Note: Cold Medicine in Winter",
+    "unlock_tea_id": "",
+    "analects_ref": "Analects VI.30",
+    "quote": "Now the man of perfect virtue, wishing to be established himself, seeks also to establish others; wishing to be enlarged himself, he seeks also to enlarge others.",
+    "xiao_he_note": "Die brushed a tax petition for a coughing neighbor today and pushed back her two coppers, even though our own rice pot scrapes bottom. He poured hot water over yesterday's spent leaves and told me: 'No family should count wen beside a sick bed, Xiao-He.'"
+  },
+  {
+    "id": "note_snow_gate",
+    "title": "Back Page: Snow-Gate Shrine (Circled in Red)",
+    "unlock_tea_id": "",
+    "analects_ref": "Analects XVII.19",
+    "quote": "The Master said: Does Heaven speak? The four seasons pursue their courses, and all things are continually being produced, but does Heaven say anything?",
+    "xiao_he_note": "Snow-Gate Shrine -- the watchman's letter says you can see the whole cloud sea from the stone table, and melt fresh snow for the pot. Wait for me up there, Die. Don't hurry the first steep."
+  }
+]

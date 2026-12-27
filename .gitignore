@@ -1,0 +1,24 @@
+# Compiled binaries & debug symbols
+*.exe
+*.pdb
+*.obj
+*.ilk
+*.exp
+*.lib
+SDL3.dll
+
+# Release packaging artifacts
+SecondSteep_Demo.zip
+dist_stage/
+
+# Local player save & settings files
+save.json
+settings.json
+
+# Compiled DXIL shaders (rebuilt by build.bat)
+shaders/compiled/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/

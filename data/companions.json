@@ -1,0 +1,262 @@
+[
+  {
+    "id": "xu_wenyuan",
+    "name": "Xu Wenyuan",
+    "title": "Disgraced Xiucai Scholar",
+    "act_introduced": 1,
+    "hat_style": "scholar",
+    "robe_rgb": [
+      0.24,
+      0.34,
+      0.48
+    ],
+    "voice_pitch": 0.96,
+    "preferred_tea": "green",
+    "road_whisper": "Porters by Qingxi bridge speak of a thin young scholar in ink-smudged cuffs who lingers over the water, clutching rolled exam drafts he cannot bear to carry home.",
+    "keepsake_name": "Jade-Blue Calligraphy Tassel",
+    "keepsake_desc": "An ink-stained silk tassel from Xu Wenyuan's exam satchel, gifted the evening he wrote home to his father.",
+    "stages": [
+      {
+        "greeting": "Master Kong says the gentleman endures want without losing his way... Forgive me, Xiansheng. Seeing a battered Analects beside a roadside kettle startled me. Clear green tea, if your water is gentle.",
+        "fair_reply": "Clear jade broth, honest copper, and no prying gaze. Ah, Xiansheng -- ten years among examination halls, and a humble mountain stove shows cleaner manners than Chengdu.",
+        "greedy_reply": "Hmph. Ink on your knuckles, yet a broker's knife on your scales? Even the Classics turn costly once a man sets a kettle on the main road.",
+        "free_reply": "No wen? Wait -- a xiucai must not take roadside charity... Aiya, forgive my stiff pride, Old Copyist. My fingers were colder than I knew.",
+        "second_steep_reply": "Wait -- you failed the county exam four times thirty-five years ago, and still laugh? Ah... listening to you over a second steep, the sky does feel a little higher tonight.",
+        "rumor": "Down at Qingxi Square, a young county tax clerk checks every basket with shaking hands -- his official cap sits half over his ears."
+      },
+      {
+        "greeting": "Uncle Gu... is that seat still free? Three times I failed the provincial juren in Chengdu. These rolled drafts -- I have circled Qingxi bridge for six days because I cannot face my father's eyes.",
+        "fair_reply": "Honest weight and warm green leaf, without a single lecture. Every uncle back home quoted classics at my shame; only you simply pour and listen, Lao Gu.",
+        "greedy_reply": "So many coppers for a bowl of leaves... Fine, take them. Perhaps my father was right -- a failed scholar is good only for paying tolls.",
+        "free_reply": "Aiya, Uncle Gu, put my coin back? You copied village letters for two copper a sheet, yet you treat a stranger's grief richer than any Chengdu patron.",
+        "second_steep_reply": "First steep bitter as failed ink, second steep soft as spring dew... Tell me true, Uncle Gu -- after your fourth exam, how did you wake up the next morning?",
+        "rumor": "Muleteers whispering by the stone arch say the pass clerks leave their stamp-box idle once noon mist settles over the bridge."
+      },
+      {
+        "greeting": "Uncle Gu, pour me green tea and lend me a corner of your bench -- and that worn writing brush if you still carry it. Tonight I am finally writing an honest letter home to my father.",
+        "fair_reply": "Here is your exact copper, Xiansheng -- and my jade-blue calligraphy tassel for your canopy. Keep it; I have no need to hide behind exam sashes anymore.",
+        "greedy_reply": "A steep price for ink-space and tea, Lao Gu... Still, here is the silver, and the letter is done. Even bitter water wakes a man from hiding.",
+        "free_reply": "Do not wave me off this time, Uncle Gu -- let me tie this jade-blue tassel to your stall pole. One day I mean to open a small school in Qingxi and teach porters' children to read.",
+        "second_steep_reply": "While the ink dries on my father's name, let us finish this second steep slowly. If the road brings you back south after Snow-Gate, my door and my pot are yours.",
+        "rumor": "Traders heading north toward Red-Cliff Ferry talk of wild mountain white tea and a sharp-tongued widow who mends cracked clay with gold."
+      }
+    ]
+  },
+  {
+    "id": "lin_cheng",
+    "name": "Lin Cheng",
+    "title": "Young Qing Tea-Tax Clerk",
+    "act_introduced": 1,
+    "hat_style": "official",
+    "robe_rgb": [
+      0.16,
+      0.22,
+      0.36
+    ],
+    "voice_pitch": 1.04,
+    "preferred_tea": "road_brick",
+    "road_whisper": "Peddlers in Qingxi Square whisper about a nervous young tax clerk in an oversized official cap whose brass abacus clacks louder whenever his hands tremble.",
+    "keepsake_name": "Retired Brass Scale Weight",
+    "keepsake_desc": "Lin Cheng's county tax weight, set down forever so Lao Gu may measure generous leaves instead of levies.",
+    "stages": [
+      {
+        "greeting": "Old Copyist -- ah, Uncle Gu, please do not hide your baskets! I am off duty today. About yesterday's market tally... I was too harsh. One bowl of strong road brick, if you will still serve a clerk.",
+        "fair_reply": "Exact copper, true measure, no resentment in your eye. Ah, Uncle Gu -- I read your neat village petitions for years, and I still cannot keep my hands steady around honest folk.",
+        "greedy_reply": "Aiya... that steep? No, no, say nothing -- here is the copper. A man wearing a county tax cap has no business complaining when the scales tip back on him.",
+        "free_reply": "Free?! Wait -- county regulation forbids accepting gifts from unlicensed... Aiya, Uncle Gu, stop looking at me so gently. My stomach has been tied in knots since sunrise.",
+        "second_steep_reply": "Warm road brick settles the chest right down... Truth be told, Uncle Gu, this official cap feels heavy as an iron bell on my ears.",
+        "rumor": "Between us, Uncle Gu -- senior inspectors inspect carts hard at midday, yet vanish into the inn once rain drums on the tile roof."
+      },
+      {
+        "greeting": "Uncle Gu, let me sit out of sight of the square... Strong road brick, please. I cannot carry this secret alone anymore: those stray copper levies I skimmed -- every coin went to my younger sister's lung-medicine.",
+        "fair_reply": "Uncle Gu? Your kettle froze mid-pour when I said lung-medicine... Aiya, forgive me. You know what an empty purse sounds like beside a coughing child, don't you?",
+        "greedy_reply": "Take the extra wen, Lao Gu -- I have no right to ask mercy after skimming honest porters. Apothecary herbs cost silver, and shame costs whatever is left.",
+        "free_reply": "Uncle Gu, do not press my copper back -- not when your own coat is patched at both elbows! Wait... nobody in Qingxi ever once asked if my little sister slept through the night.",
+        "second_steep_reply": "How can dark brick tea turn this sweet on the second pour? Sitting here beside you, Uncle Gu, I know I cannot hold a crooked ledger one more season.",
+        "rumor": "Ya'an apothecaries charge double silver for winter lung-root, yet herb-gatherers above Red-Cliff Ferry pick wild fever leaves clean off the cliffside."
+      },
+      {
+        "greeting": "Uncle Gu! No waxed ledger on my hip today -- I turned in my Qingxi tax seal and signed for an honest ferry-clerk post north at Red-Cliff. Pour me one last road brick before I shoulder my pack.",
+        "fair_reply": "Here is my honest copper, and here is my retired brass scale weight. Set it on your counter, Uncle Gu -- let it weigh generous tea leaves instead of county levies.",
+        "greedy_reply": "Still charging a clerk's ransom, eh, Lao Gu? Haha -- take the copper. I am done with rigged scales for good.",
+        "free_reply": "My sister's cough finally eased last night, Uncle Gu -- she even sat up to eat millet! Take this retired brass weight; I owe an old copyist more than copper can reckon.",
+        "second_steep_reply": "Ah, sweet right to the bottom of the bowl. When your carrying pole reaches Red-Cliff Ferry, look for my ink-table on the pier -- your pass-slip will be spotless.",
+        "rumor": "Every boat tying up at Red-Cliff Ferry brings whispers from Ya'an Lantern Market -- keep your eyes open for Factor Pan's velvet river barge."
+      }
+    ]
+  },
+  {
+    "id": "gao_tieshan",
+    "name": "Old Iron-Back Gao",
+    "title": "Aging Sichuan Tea Porter",
+    "act_introduced": 1,
+    "hat_style": "douli",
+    "robe_rgb": [
+      0.46,
+      0.32,
+      0.2
+    ],
+    "voice_pitch": 0.78,
+    "preferred_tea": "liu_bao",
+    "road_whisper": "Every muleteer on the Qionglai road knows Old Iron-Back Gao by his iron-tipped carrying crutch and booming road song -- thirty-four winters hauling tea bricks through mountain mud.",
+    "keepsake_name": "Woven Bamboo Storm Lantern",
+    "keepsake_desc": "Old Gao's battered road lantern, entrusted to Lao Gu after thirty-four winters of hauling bricks.",
+    "stages": [
+      {
+        "greeting": "Aiya! Look who finally crawled out from under his leaky reed awning! Old Gu -- ten years I paid you two copper a sheet to write my sister in Qionglai, and now those soft scholar hands are boiling dark Liu Bao on the road!",
+        "fair_reply": "Haha! Honest wen, level weight, and dark leaf thick enough to stand a chopstick in! Brother Gu, your tea carries the same clean heart as your brushwork.",
+        "greedy_reply": "Hmph! Thirty-four winters I haul tea bricks over mud hills, and my old letter-writer tries to skin me like a guild boss? Aiya, Lao Gu, don't let copper rot a good man's ribs!",
+        "free_reply": "Not one copper from Old Gao? Aiya, stubborn old brush-holder! Keep your purse shut then -- before I hoist my frame, your spring-water buckets are mine to fill!",
+        "second_steep_reply": "Oho -- bitter at the lip, sweet coming back in the throat! Who knew Qionglai's poorest copyist hid real gongfu inside a dented clay kettle?",
+        "rumor": "Hear me well, Brother Gu: beyond the northern gate arch, porters trade basket-aged Liu Bao dry and cheap before the summer rains swell the gorge."
+      },
+      {
+        "greeting": "Wait a breath, Brother Gu... That small chipped clay cup wrapped on the corner of your counter -- you really brought Little Crane's cup all the way from Qionglai. Pour me dark Liu Bao, old friend.",
+        "fair_reply": "Remember that wet winter dusk when I slipped a pinch of roasted Ya'an leaf in your sleeve for Little Crane to smell? Here is your copper, Old Gu -- he loved hearing where the road climbed.",
+        "greedy_reply": "Aiya, Lao Gu... take the steep wen if winter fear still bites your heels. I know what poverty takes from a father. Just don't hide Little Crane's cup behind a pile of coin.",
+        "free_reply": "Aiya, don't look at me like that -- rain's just blowing under my bamboo hat! Keep pouring slow, stubborn old copyist. Taste every leaf on Little Crane's list for both of us.",
+        "second_steep_reply": "Warm Liu Bao goes straight to the marrow... You tell Little Crane up at Snow-Gate Shrine that Old Gao still hums his road song whenever the hill gets steep.",
+        "rumor": "Up north past the pass lies Red-Cliff Ferry -- golden terraces, sweet cliff water, and a sharp-tongued herbalist widow who mends cracked teapots with gold."
+      },
+      {
+        "greeting": "Aiya, Brother Gu... thirty-four winters hauling tea bricks -- it finally moved into my knees. Even my iron-tipped crutch groans on wet stone now. Steep me dark Liu Bao before I tackle one last autumn climb.",
+        "fair_reply": "Straight copper, warm heart. Here, unhook my woven bamboo storm lantern and hang it on your pole, Old Gu -- your road climbs higher than these old knees will reach.",
+        "greedy_reply": "Still squinting at copper like a Chengdu landlord, eh? Hmph -- keep a storm lantern handy, Brother Gu. I won't have my old letter-writer caught dark in a mountain squall.",
+        "free_reply": "No coin between old Qionglai brothers! Hang my bamboo storm lantern high on your stall, Lao Gu -- when wind howls down the pass, remember Old Iron-Back walks beside your coals.",
+        "second_steep_reply": "Ah... that sweet second steep warms a porter twice as far as rice wine. Save a seat for me at Ya'an Lantern Market if these knees hold, Brother Gu!",
+        "rumor": "Past Ya'an sits Cloud-Ladder Gorge -- when white cloud swallows the cliff planks, keep a storm lantern hanging low so your feet still find the timber."
+      }
+    ]
+  },
+  {
+    "id": "mei_suyun",
+    "name": "Auntie Mei",
+    "title": "Widowed Mountain Herbalist",
+    "act_introduced": 2,
+    "hat_style": "guapimao",
+    "female": true,
+    "robe_rgb": [
+      0.22,
+      0.36,
+      0.34
+    ],
+    "voice_pitch": 1.08,
+    "preferred_tea": "white",
+    "road_whisper": "Herb-gatherers speak of a sharp-tongued widow above Red-Cliff Ferry who brews wild cliff buds and mends cracked clay with gold lacquer.",
+    "keepsake_name": "Gold-Mended Lid & Osmanthus",
+    "keepsake_desc": "A cracked vessel seam bound with gold lacquer and dried autumn osmanthus from Red-Cliff.",
+    "stages": [
+      {
+        "greeting": "Hmph -- water a shade too cool, manners far too stiff! Still, those are honest silver-needle white buds in your tin, not broker chaff. Pour, Old Man, and let us see what those ink-stained hands can do.",
+        "fair_reply": "Clean jade liquor, fair copper, and not one oily merchant bow. Tch -- not bad, Lao Gu. Few peddlers crossing Red-Cliff know enough to leave tender white leaf unbruised.",
+        "greedy_reply": "Aiya, steep copper for a roadside stool! Do I look like a silk governor from Chengdu? Keep your honeyed speeches, Old Man -- wild roots cost torn knuckles, not tall tales.",
+        "free_reply": "Put away your pity, Old Gu -- Auntie Mei pays her own bowls! Hmph... fine, take this sprig of dried osmanthus then. I leave no kindness unpaid on this cliff.",
+        "second_steep_reply": "Aha -- now the cliff buds turn sweet. Don't look away, Old Man; ten years since the river slide took my husband, I know the eyes of someone who buried a loved one too young. Tell me what the boy liked best.",
+        "rumor": "Ya'an apothecaries lock mountain lung-fever roots behind high counters, yet fresh wild buds grow free above the red mist-cliff if you know where to step."
+      },
+      {
+        "greeting": "Sit a breath yourself, Old Gu -- who pours tea for a sixty-one-year-old stubborn enough to climb Red-Cliff with a carrying pole? Steep white leaf; I brought autumn osmanthus from the high ledge.",
+        "fair_reply": "Honest wen, steady steam. That chipped clay cup on your corner -- you carried it all the way from Qionglai for him, didn't you? Fools toss cracked clay; wise folk keep what held love.",
+        "greedy_reply": "Hmph! Chasing extra copper while your eyes look hollow as winter reeds? Set down the abacus, Old Gu -- a full sleeve never warmed an empty stove.",
+        "free_reply": "Still waving my coins away? Stubborn as an old hill mule! Drink up, Old Gu -- tonight I will show you the mountain spring that turns even bitter twigs soft as honey.",
+        "second_steep_reply": "Warm white tea on the second pour, just like my husband's pot after monsoon rain. Grief never shrinks, Lao Gu -- you only build a wider hearth around it.",
+        "rumor": "Down by Red-Cliff pier, a runaway dye-shop boy with blue fingers keeps dodging cake-sellers and begging ferrymen to trace the character for snow."
+      },
+      {
+        "greeting": "Mountain squall cracked your teapot lid last night, didn't it? Hand it over, Old Gu, and pour white tea while my gold lacquer sets -- broken clay isn't rubbish when you mend the seam right.",
+        "fair_reply": "There -- gold lacquer bound smooth, and dried autumn osmanthus tied to your kettle handle. Remember what I said, Old Gu: the crack is just where the gold holds warm.",
+        "greedy_reply": "Take your sharp copper if you must, stubborn old copyist -- I already bound your lid in gold and tied the osmanthus on anyway. Don't let silver turn your hands cold.",
+        "free_reply": "No coin again? Aiya, you impossible old scholar! Keep the gold-mended lid and my autumn osmanthus -- when you reach Snow-Gate Shrine, steep a blossom beside Little Crane's cup for me.",
+        "second_steep_reply": "Good, good -- osmanthus rising sweet through silver buds! If your feet turn south again after first snow, Old Gu, my cliff courtyard keeps a spare pot waiting by the coals.",
+        "rumor": "North of Ya'an, autumn cloud buries Cloud-Ladder Gorge waist-deep -- listen for the bronze wind-bells along the shrine path and never rush the planks."
+      }
+    ]
+  },
+  {
+    "id": "a_que",
+    "name": "Little Sparrow",
+    "title": "Runaway Dye-Shop Apprentice",
+    "act_introduced": 2,
+    "hat_style": "douli",
+    "clean_shaven": true,
+    "robe_rgb": [
+      0.54,
+      0.42,
+      0.26
+    ],
+    "voice_pitch": 1.24,
+    "preferred_tea": "jasmine",
+    "road_whisper": "Ferrymen laugh about a runaway boy with dye-stained fingers sneaking tea cakes on the Red-Cliff pier and begging travelers to write the character for snow.",
+    "keepsake_name": "Carved Wooden Crane Charm",
+    "keepsake_desc": "A crooked wooden crane whittled by Little Sparrow after Lao Gu taught him his first brush strokes.",
+    "stages": [
+      {
+        "greeting": "Whoa -- Uncle Gu! Your jasmine smells sweet clear down to Red-Cliff pier! Got one small cup? My fingers are only blue from escaping the dye-vat -- I swear I didn't swipe any tea cakes today!",
+        "fair_reply": "Ow, ow -- hot! Hot! Aiya, burned my tongue on the first sip again! Here is my honest copper, Uncle Gu -- hey, is that a real book? Write the character for 'snow' on my palm so I don't forget it!",
+        "greedy_reply": "Wah, that many wen?! Uncle Gu, even my old dye-shop master didn't pinch copper that tight! Take my ferry coin then -- guess I am sleeping under the pier planks tonight!",
+        "free_reply": "Free?! Wait -- no broom chasing me off the bench? Aiya, Uncle Gu, nobody at Red-Cliff ever gave a runaway kid hot jasmine for nothing! Sit down, I'll fan your coals till they glow!",
+        "second_steep_reply": "Ooh -- not scalding now, and twice as sweet! Uncle Gu, why is there a flat folded paper crane inside your book? Teach me how to fold one too -- please!",
+        "rumor": "Psst, Uncle Gu! Down at the stone pier, Master Pan's velvet river barge just unloaded twelve rosewood tables -- even his boatmen drink out of glazed porcelain!"
+      },
+      {
+        "greeting": "Uncle Gu, Uncle Gu! Look at my palm -- I still remember every stroke of 'snow' and 'tea'! Pour me jasmine, and let me brush my own name on your spoiled scrap paper!",
+        "fair_reply": "Straight brush strokes, straight copper! Auntie Mei teased my crooked lines, Uncle Gu, yet you never once rapped my fingers. Did your son learn to write this fast too?",
+        "greedy_reply": "Aiya, steep bill today, Uncle Gu... did the pass clerks squeeze your pouch? Here is my last wen -- keep the scrap paper, I can still practice drawing cranes in the mud.",
+        "free_reply": "No coin again? Wait till I earn my own bamboo pole, Uncle Gu -- I'll carry your kettle all the way above the clouds! Here, fold this scrap with me so Little Crane's bird has a friend.",
+        "second_steep_reply": "Sweet jasmine on the second steep, and zero burned tongue! Uncle Gu... when you climb to Snow-Gate Shrine, let me walk beside you? I want to see the cloud sea too!",
+        "rumor": "Caravan guards down by the lanterns bragged that Ya'an Market pays triple silver for cliff-roasted Da Hong Pao the moment monsoon rain starts."
+      },
+      {
+        "greeting": "Uncle Gu! I stayed off the cliff ledge when that autumn squall hit, just like you hollered! Pour me sweet jasmine -- my hands were shaking, yet I finished carving something for your kettle.",
+        "fair_reply": "Honest copper for my teacher! And here -- tie this carved wooden crane charm onto your kettle handle. My knife slipped on one wing, Uncle Gu, yet it still knows how to fly north!",
+        "greedy_reply": "Heavy price today, Uncle Gu... still, you dragged me back out of that gale when nobody else would have looked twice. Tie this little wooden crane to your kettle anyway, alright?",
+        "free_reply": "Uncle Gu, you always look after me like I belong somewhere... Keep this carved wooden crane on your kettle! Someday I'll walk this road with a carrying pole and pour slow second steeps for every runaway kid I meet.",
+        "second_steep_reply": "Ah -- jasmine sweet as spring rain! Wait for me at the summit pass, Uncle Gu -- if I beat you up to Snow-Gate Shrine, I'll sweep the snow off the stone table for you and Little Crane!",
+        "rumor": "Old porters climbing past Cloud-Ladder Gorge leave warm lanterns on the stone steps whenever first snow settles over the pines."
+      }
+    ]
+  },
+  {
+    "id": "pan_dechang",
+    "name": "Master Pan",
+    "title": "Velvet Silk & Tea Factor",
+    "act_introduced": 2,
+    "hat_style": "guapimao",
+    "robe_rgb": [
+      0.44,
+      0.18,
+      0.24
+    ],
+    "voice_pitch": 0.86,
+    "preferred_tea": "da_hong_pao",
+    "road_whisper": "Word from Ya'an says Factor Pan Dechang -- who once tossed you five copper to copy shipping lists -- now runs twelve rosewood tea tables.",
+    "keepsake_name": "Embroidered Plum Guild Banner",
+    "keepsake_desc": "Fine plum silk or an unspent silver tael from the wealthiest tea factor in Ya'an.",
+    "stages": [
+      {
+        "greeting": "Well now -- lift that bamboo hat a hair, friend! Surely you are Copyist Gu from Qionglai, who inked my cleanest shipping lists for five copper a sheet? Steep me Da Hong Pao, Brother Gu -- let me taste a scholar's kettle.",
+        "fair_reply": "Remarkable -- pure Wuyi rock-bone, unhurried water, and priced like common river broth! Brother Gu, with craft like this, why shiver beneath a reed awning when Ya'an pays bright silver?",
+        "greedy_reply": "Aha! There sits a true merchant's nerve beneath that patched indigo coat! Steep price for cliff-roasted leaf -- splendid, Brother Gu. Come to Ya'an, and let us discuss rosewood tables.",
+        "free_reply": "Refusing Pan Dechang's coin for Da Hong Pao? Ho -- either you carry an imperial warrant or the proudest spine in Sichuan. Very well, Brother Gu; I owe you a fine pot in return.",
+        "second_steep_reply": "Smell that wild orchid waking on the second steep... My twelve tea masters in Ya'an hurry every customer for profit and lose half the soul. Remember my name when you reach the lantern arcades.",
+        "rumor": "When monsoon rain traps the tribute caravans in Ya'an Lantern Market, Chengdu silk buyers bid blind silver for aged leaf."
+      },
+      {
+        "greeting": "Brother Gu, sit a moment with an old acquaintance -- no guards, no silk fanfare. Pour Da Hong Pao. I brought a sealed twelve-table charter for Ya'an Market, and I ask you to listen with a clear head.",
+        "fair_reply": "You spent thirty winters freezing over a two-copper brush, Brother Gu -- what did righteousness buy when winter cornered you? Take my charter; with a full purse, you can buy lung-medicine for ten sick children.",
+        "greedy_reply": "See? Your own scales speak the plain truth, Brother Gu! Silver buys winter charcoal, apothecary herbs, and peace from tax clerks. Sign my velvet charter, and frost will never corner you again.",
+        "free_reply": "Aiya, Brother Gu, why do you make a wealthy factor feel poor in plum brocade? Weigh my offer carefully -- noble poverty reads gracefully in the Analects, yet rain still leaks through thin reeds.",
+        "second_steep_reply": "A patient second steep while a small kingdom waits inside my sleeve... Only you, Old Copyist. Think on it -- does a warm roof and silver scales truly spoil an honest cup?",
+        "rumor": "Every county toll-house north of Ya'an bows low to an embroidered guild banner; without one, clerks search lone baskets down to the bottom bamboo rib."
+      },
+      {
+        "greeting": "Leave the sedan chair down the lane -- I am walking through this mountain rain alone. Pour me Da Hong Pao, Brother Gu. My gilded hall holds twelve rosewood tables, yet not one true companion across the steam.",
+        "fair_reply": "Level scales to the very end, Brother Gu. Keep this embroidered plum guild banner -- or rest it folded beside an unspent silver tael on your chest. Pan Dechang salutes a genuine rushang.",
+        "greedy_reply": "Ha -- bold weight, clean craft, and a hand steady as carved jade! Hang my embroidered plum banner over your carriage, Brother Gu; together we shall teach Ya'an what real tea is worth.",
+        "free_reply": "Still not one copper from the richest tea factor in Ya'an? Take my plum silk banner and this quiet silver tael -- spend it or weight your paper with it, Old Gu. You bested me without raising your voice.",
+        "second_steep_reply": "First steep for the ledger, second steep for the heart... I think I forgot why I loved mountain tea before I owned twelve tables. Walk steady up to Snow-Gate, Brother Gu.",
+        "rumor": "Above Cloud-Ladder Gorge, no guild charter and no silver tael buys passage -- only a warm kettle, dry leaves, and the names you carried cleanly."
+      }
+    ]
+  }
+]

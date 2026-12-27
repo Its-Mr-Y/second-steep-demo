@@ -1,0 +1,226 @@
+[
+  {
+    "id": "m_sincere_01",
+    "stance": "sincere",
+    "short_label": "Honest Weight",
+    "line": "A leaf short today, a friend short tomorrow -- here, Brother, the full measure.",
+    "favored_class": "laborer"
+  },
+  {
+    "id": "m_sincere_02",
+    "stance": "sincere",
+    "short_label": "Coarse Rice, Joy",
+    "line": "Coarse rice, clear spring water, an arm for a pillow -- what joy is lacking, Shifu?",
+    "favored_class": "monk"
+  },
+  {
+    "id": "m_sincere_03",
+    "stance": "sincere",
+    "short_label": "Keep Your Word",
+    "line": "Fine speeches, I have few. Good tea needs no shouting -- let the first sip answer.",
+    "favored_class": "scholar"
+  },
+  {
+    "id": "m_sincere_04",
+    "stance": "sincere",
+    "short_label": "Virtue Has Neighbors",
+    "line": "Virtue never stands alone. Sit, sit -- make room on the bench while this mist clears.",
+    "favored_class": "any"
+  },
+  {
+    "id": "m_flattery_01",
+    "stance": "flattery",
+    "short_label": "Distant Friend",
+    "line": "A friend from afar brings joy -- a guest of your bearing, Laoban, brings double joy!",
+    "favored_class": "merchant"
+  },
+  {
+    "id": "m_flattery_02",
+    "stance": "flattery",
+    "short_label": "Pillar of Order",
+    "line": "Where your good name travels, even mountain winds bow low -- allow my finest bowl.",
+    "favored_class": "official"
+  },
+  {
+    "id": "m_flattery_03",
+    "stance": "flattery",
+    "short_label": "Rare Discernment",
+    "line": "Common folk taste only hot water; a scholar like you reads the whole mountain in steam.",
+    "favored_class": "scholar"
+  },
+  {
+    "id": "m_flattery_04",
+    "stance": "flattery",
+    "short_label": "Prosperous Gate",
+    "line": "Goods go out, silver rolls home -- Laoban, even this stubborn pass favors your trade!",
+    "favored_class": "merchant"
+  },
+  {
+    "id": "m_wit_01",
+    "stance": "wit",
+    "short_label": "Not About Taxes",
+    "line": "The Master taught rites and music; a county tax on boiled water, I missed that page.",
+    "favored_class": "any"
+  },
+  {
+    "id": "m_wit_02",
+    "stance": "wit",
+    "short_label": "Empty Cup Zen",
+    "line": "Emptiness I know well, Shifu -- one glance inside my coin box taught me everything.",
+    "favored_class": "monk"
+  },
+  {
+    "id": "m_wit_03",
+    "stance": "wit",
+    "short_label": "Haste Makes Dregs",
+    "line": "Hurry the mule, you reach the ridge; hurry the kettle, Brother, you only drink grief.",
+    "favored_class": "laborer"
+  },
+  {
+    "id": "m_wit_04",
+    "stance": "wit",
+    "short_label": "Small Ledger",
+    "line": "My whole estate is two bamboo baskets and one clay pot -- shall I declare the steam too?",
+    "favored_class": "official"
+  },
+  {
+    "id": "m_sincere_05",
+    "stance": "sincere",
+    "short_label": "Salt on the Ridge",
+    "line": "You haul the salt uphill on your own back; at least let me bring hot tea to your hands.",
+    "favored_class": "laborer"
+  },
+  {
+    "id": "m_sincere_06",
+    "stance": "sincere",
+    "short_label": "Faith Across Miles",
+    "line": "Keep your beam-scale true in Ya'an, and your good word carries a thousand li south.",
+    "favored_class": "merchant"
+  },
+  {
+    "id": "m_sincere_07",
+    "stance": "sincere",
+    "short_label": "Quiet Service",
+    "line": "When the stone dike holds through spring rain, every village knows whose hands served well.",
+    "favored_class": "official"
+  },
+  {
+    "id": "m_sincere_08",
+    "stance": "sincere",
+    "short_label": "The Second Steep",
+    "line": "First steep wakes the leaf; second steep opens the heart -- stay for the huigan, Brother.",
+    "favored_class": "any"
+  },
+  {
+    "id": "m_flattery_05",
+    "stance": "flattery",
+    "short_label": "Ink and Glory",
+    "line": "One brush, ten thousand words -- Old Sir, the palace hall ought to borrow your inkstone!",
+    "favored_class": "scholar"
+  },
+  {
+    "id": "m_flattery_06",
+    "stance": "flattery",
+    "short_label": "Pillars of Sichuan",
+    "line": "Broad shoulders carrying mountain and road alike -- Brother, Sichuan stands on backs like yours!",
+    "favored_class": "laborer"
+  },
+  {
+    "id": "m_flattery_07",
+    "stance": "flattery",
+    "short_label": "Mountain Stillness",
+    "line": "High mountain, flowing water -- Shifu, what rare leaf could match your quiet heart?",
+    "favored_class": "monk"
+  },
+  {
+    "id": "m_wit_05",
+    "stance": "wit",
+    "short_label": "No Limit on Wine",
+    "line": "The Master kept merchants at arm's length, yet on good wine he never drew a line.",
+    "favored_class": "scholar"
+  },
+  {
+    "id": "m_wit_06",
+    "stance": "wit",
+    "short_label": "Fleeting Silver",
+    "line": "My silver vanishes quicker than ridge mist -- at least the mist waits for sunrise, Laoban!",
+    "favored_class": "merchant"
+  },
+  {
+    "id": "m_wit_07",
+    "stance": "wit",
+    "short_label": "A Leaf Learns",
+    "line": "Sit, sit -- even a stubborn leaf turns sweet once it sits in hot water a second time.",
+    "favored_class": "any"
+  },
+  {
+    "id": "m_sincere_09",
+    "stance": "sincere",
+    "short_label": "A Pause for Thought",
+    "line": "Three parts leaf, seven parts water -- let one quiet cup settle ten pages of reading.",
+    "favored_class": "scholar"
+  },
+  {
+    "id": "m_sincere_10",
+    "stance": "sincere",
+    "short_label": "Still Waters",
+    "line": "Still water holds a thousand peaks in its bowl, yet claims not a single stone as its own.",
+    "favored_class": "monk"
+  },
+  {
+    "id": "m_sincere_11",
+    "stance": "sincere",
+    "short_label": "A Fair Copper",
+    "line": "One wen earned on level scales outlasts a hundred smooth bows and ten heavy purses.",
+    "favored_class": "merchant"
+  },
+  {
+    "id": "m_sincere_12",
+    "stance": "sincere",
+    "short_label": "Two Cups, One Leaf",
+    "line": "At home we lean on kin; on the road we share one pot -- what I drink myself, I pour for you.",
+    "favored_class": "any"
+  },
+  {
+    "id": "m_flattery_08",
+    "stance": "flattery",
+    "short_label": "Imperial Peace",
+    "line": "Clear skies above, fair judgments below -- even my humble clay kettle stands straighter today!",
+    "favored_class": "official"
+  },
+  {
+    "id": "m_flattery_09",
+    "stance": "flattery",
+    "short_label": "Golden Abacus",
+    "line": "Others count loose copper; Laoban, your sharp abacus counts whole harvests -- take the top jar!",
+    "favored_class": "merchant"
+  },
+  {
+    "id": "m_flattery_10",
+    "stance": "flattery",
+    "short_label": "Honor at My Stove",
+    "line": "A worthy guest beneath my little bamboo awning -- today the whole mountain lends me face!",
+    "favored_class": "any"
+  },
+  {
+    "id": "m_wit_08",
+    "stance": "wit",
+    "short_label": "Still Steep",
+    "line": "Hot tea mends tired knees, Brother -- pity nobody told Erlang Pass to flatten out!",
+    "favored_class": "laborer"
+  },
+  {
+    "id": "m_wit_09",
+    "stance": "wit",
+    "short_label": "The Untested Kettle",
+    "line": "Lucky for us both, Old Sir -- the imperial exam never asked when spring water hits crab-eyes.",
+    "favored_class": "scholar"
+  },
+  {
+    "id": "m_wit_10",
+    "stance": "wit",
+    "short_label": "Leave to Rise",
+    "line": "The mountain lends water, the pine lends fire -- only the tally desk asks for vermilion ink!",
+    "favored_class": "official"
+  }
+]

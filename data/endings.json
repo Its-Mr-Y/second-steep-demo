@@ -1,0 +1,44 @@
+[
+  {
+    "id": "opening_dilemma",
+    "title": "First Morning on the Road",
+    "subtitle": "One Tea Brick, Five Wen, and Little Crane's List",
+    "body": "Spring mist clings to Qingxi Valley, cool enough to taste. Three quiet days after folding his leaky two-copper copyist awning in Qionglai, sixty-one-year-old Lao Gu shoulders a bamboo carrying pole, one hometown tea brick, and five final copper wen. Wrapped in oiled cloth sits Xiao-He's chipped clay cup; tucked inside his battered Analects rests a flat paper crane and his son's margin list of mountain teas climbing north toward Red-Cliff Ferry and Snow-Gate.",
+    "analects_closing": "The first steep wakes the bitter leaf and is poured away in haste; only in the second steep does the mountain open its sweetness."
+  },
+  {
+    "id": "early_wine",
+    "title": "A Warm Bed, An Empty Dawn",
+    "subtitle": "Secret Early Ending - Sold Your Only Tea Brick",
+    "body": "Lao Gu trades his lone Qionglai tea brick for warm huangjiu wine, soft cotton quilts, and one night free of ridge frost. At sunrise the inn brazier is grey ash, his bamboo baskets hang light as reeds, and Xiao-He's chipped clay cup remains wrapped in oiled cloth beside a cold kettle -- the long road north toward Red-Cliff Ferry and Snow-Gate waking without a single leaf left to steep.",
+    "analects_closing": "He who drinks his seed-grain before the morning pass opens buys one sweet dream and wakes to a cold stove and an unfinished promise."
+  },
+  {
+    "id": "righteous_peddler",
+    "title": "The Righteous Peddler",
+    "subtitle": "Demo Finale - A Thousand Cups, One Hearth",
+    "body": "Old Gu's dented clay kettle never filled a silver chest, yet when cold rain sweeps Qingxi Valley, someone always shelters his bench. Iron-Back Gao drops dry pinewood; Xu Wenyuan brushes a clean wooden sign; young Lin Cheng walks past without opening his tally book. Beside the coals sits Xiao-He's chipped clay cup, warm in the mist as Lao Gu turns his pole north toward Red-Cliff Ferry and Snow-Gate.",
+    "analects_closing": "Coarse leaf and clear water still hold deep joy -- bitterness passes at the lip, and honest huigan carries an old copyist across a thousand li."
+  },
+  {
+    "id": "velvet_merchant",
+    "title": "The Velvet-Tongued Merchant",
+    "subtitle": "Demo Finale - Full Chest, Empty Bench",
+    "body": "After thirty winters copying receipts for two copper a sheet, silver at last crowds Gu Fuyuan's chest and his bows glide smooth as Ya'an silk. Yet dusk brings dust to his guest bench, and Xiao-He's chipped clay cup stays wrapped deep in his trunk where he need not look at its rim. Down the lane, porters huddle around a dented pot sharing one coarse bowl, their laughter drifting north toward Red-Cliff Ferry.",
+    "analects_closing": "Honey on the rim draws a buyer once; only when the kettle cools does a wealthy man taste how lonely a heavy purse can be."
+  },
+  {
+    "id": "confucian_merchant",
+    "title": "The Rushang (Confucian Merchant)",
+    "subtitle": "Demo Finale - Virtue and Craft in Balance",
+    "body": "One fair wen on level scales, ten seasons of returning guests. With the quiet steadiness of a lifelong village copyist, Lao Gu weighed every mountain leaf cleanly from Qionglai mist to Qingxi stone bridge. Honest copper now steadies his pole, Xiao-He's chipped cup and flat paper crane travel in pride beside the stove, and caravans bound north for Red-Cliff Ferry and Snow-Gate call for Uncle Gu's patient second steep by name.",
+    "analects_closing": "The gentleman sets righteousness before gain; the wise tea peddler brews so cleanly that the sweetness of one rises inside the other."
+  },
+  {
+    "id": "unlicensed_ghost",
+    "title": "Ghost of the Tea Horse Road",
+    "subtitle": "Demo Finale - Keeper of Valley Secrets",
+    "body": "One bamboo carrying pole, Xiao-He's margin-stained Analects, and not a single vermilion seal in the Qing county register. Slipping past tollgates by goat tracks, twin river lanterns, and quiet nods from porters, Old Gu is mountain fog to yamen clerks and a warm stove to every tired traveler. With Little Crane's chipped clay cup wrapped safe in oiled hemp, his singing kettle steals north toward Red-Cliff Ferry and Snow-Gate.",
+    "analects_closing": "The Master prized a rectified name on the register, yet the sweetest second steep belongs to an old copyist walking free beyond the taxman's roll."
+  }
+]

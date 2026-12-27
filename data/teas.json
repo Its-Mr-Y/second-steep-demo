@@ -1,0 +1,189 @@
+[
+  {
+    "id": "road_brick",
+    "name": "Compressed Road Brick",
+    "short_name": "Road Brick",
+    "buy_cost": 9,
+    "fair_price": 3,
+    "steep_seconds": 1.8,
+    "servings_per_buy": 4,
+    "liquor_rgb": [
+      0.56,
+      0.28,
+      0.11
+    ],
+    "note": "Pressed for the frontier trade, tasting of camphor, pine, and cured leather.",
+    "brewing_tip": "Break off a corner; boil hard over charcoal until thick and fragrant.",
+    "region": "Ya'an, Sichuan"
+  },
+  {
+    "id": "green",
+    "name": "Sichuan Green Leaf",
+    "short_name": "Green Tea",
+    "buy_cost": 15,
+    "fair_price": 5,
+    "steep_seconds": 2.0,
+    "servings_per_buy": 4,
+    "liquor_rgb": [
+      0.68,
+      0.78,
+      0.36
+    ],
+    "note": "Bright jade infusion tastes of crisp bamboo shoots and early spring dew.",
+    "brewing_tip": "Use gentle mountain spring water just below a boil.",
+    "region": "Mengding Mountain, Sichuan"
+  },
+  {
+    "id": "jasmine",
+    "name": "Scented Jasmine",
+    "short_name": "Jasmine",
+    "buy_cost": 21,
+    "fair_price": 7,
+    "steep_seconds": 2.2,
+    "servings_per_buy": 4,
+    "liquor_rgb": [
+      0.88,
+      0.78,
+      0.34
+    ],
+    "note": "Fragrant night-blooming jasmine layered over tender spring leaves in Fuzhou.",
+    "brewing_tip": "Pour hot mountain spring water; steep gently until petals unfurl.",
+    "region": "Fujian, Fuzhou Prefecture"
+  },
+  {
+    "id": "sheng_puer",
+    "name": "Yunnan Sheng Pu'er",
+    "short_name": "Sheng Pu'er",
+    "buy_cost": 30,
+    "fair_price": 8,
+    "steep_seconds": 2.5,
+    "servings_per_buy": 5,
+    "liquor_rgb": [
+      0.85,
+      0.56,
+      0.18
+    ],
+    "note": "Wild arbor leaves yield brisk camphor notes and a fierce, cooling finish.",
+    "brewing_tip": "Boiling mountain spring water unleashes fierce qi.",
+    "region": "Six Famous Tea Mountains"
+  },
+  {
+    "id": "white",
+    "name": "Silver Needle White",
+    "short_name": "White Tea",
+    "buy_cost": 35,
+    "fair_price": 9,
+    "steep_seconds": 2.7,
+    "servings_per_buy": 5,
+    "liquor_rgb": [
+      0.91,
+      0.85,
+      0.62
+    ],
+    "note": "Silver buds unfurl in gentle jade liquor, favored in the Qianlong court.",
+    "brewing_tip": "Use soft warm water; let tender buds steep slowly.",
+    "region": "Fuding, Fujian"
+  },
+  {
+    "id": "red",
+    "name": "Smoked Wuyi Red Tea",
+    "short_name": "Red Tea",
+    "buy_cost": 40,
+    "fair_price": 10,
+    "steep_seconds": 2.9,
+    "servings_per_buy": 5,
+    "liquor_rgb": [
+      0.76,
+      0.22,
+      0.1
+    ],
+    "note": "Pine smoke and dark plum; tribute tea favored by the Qianlong court.",
+    "brewing_tip": "Brew boiling water over dark leaves until pine aroma fills the room.",
+    "region": "Wuyi Mountains, Fujian"
+  },
+  {
+    "id": "oolong",
+    "name": "Roasted Wuyi Oolong",
+    "short_name": "Oolong",
+    "buy_cost": 45,
+    "fair_price": 11,
+    "steep_seconds": 3.1,
+    "servings_per_buy": 5,
+    "liquor_rgb": [
+      0.86,
+      0.48,
+      0.14
+    ],
+    "note": "Charcoal-baked rock tea with rich mineral depth and orchid fragrance.",
+    "brewing_tip": "Steep boiling water briefly in Yixing clay to capture rock bone.",
+    "region": "Wuyi Mountains, Fujian"
+  },
+  {
+    "id": "liu_bao",
+    "name": "Basket-Aged Liu Bao",
+    "short_name": "Liu Bao",
+    "buy_cost": 50,
+    "fair_price": 12,
+    "steep_seconds": 3.3,
+    "servings_per_buy": 5,
+    "liquor_rgb": [
+      0.46,
+      0.12,
+      0.08
+    ],
+    "note": "Pressed in bamboo baskets, yielding a deep betel-nut aroma prized on damp mountain roads.",
+    "brewing_tip": "Boil briskly over charcoal; let the dark liquor rest in coarse clay.",
+    "region": "Cangwu, Guangxi"
+  },
+  {
+    "id": "aged_white",
+    "name": "Seven-Year Aged White",
+    "short_name": "Aged White",
+    "buy_cost": 55,
+    "fair_price": 13,
+    "steep_seconds": 3.5,
+    "servings_per_buy": 5,
+    "liquor_rgb": [
+      0.84,
+      0.5,
+      0.19
+    ],
+    "note": "A medicinal brew of camphor and dried herbs aged in tribute jars.",
+    "brewing_tip": "Use boiling water; steep long until the liquor turns deep amber.",
+    "region": "Taimu Mountains, Fujian"
+  },
+  {
+    "id": "da_hong_pao",
+    "name": "Da Hong Pao Oolong",
+    "short_name": "Da Hong Pao",
+    "buy_cost": 70,
+    "fair_price": 16,
+    "steep_seconds": 4.0,
+    "servings_per_buy": 5,
+    "liquor_rgb": [
+      0.82,
+      0.34,
+      0.09
+    ],
+    "note": "Rock tea born of sheer cliffs, offering deep orchid fragrance.",
+    "brewing_tip": "Scald clay, steep till liquor turns deep amber.",
+    "region": "Wuyi Mountains, Fujian"
+  },
+  {
+    "id": "ancient_tree",
+    "name": "Ancient Tree Gushu",
+    "short_name": "Ancient Tree",
+    "buy_cost": 95,
+    "fair_price": 22,
+    "steep_seconds": 4.5,
+    "servings_per_buy": 5,
+    "liquor_rgb": [
+      0.92,
+      0.72,
+      0.24
+    ],
+    "note": "Wild orchid and rich camphor echo from imperial tribute trees of the southern wild.",
+    "brewing_tip": "Pour boiling spring water; steep briskly to release deep camphor fragrance.",
+    "region": "Yunnan, Six Tea Mountains"
+  }
+]
